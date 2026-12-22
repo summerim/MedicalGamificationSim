@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxnanbnsnfns00010000101" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4FBDF4">
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="pxabnsnfns00000000101" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4FBDF4">
   <layouts>
-    <layout name="npnxnanbsnfns00000000101" font="Lato" controllayout="npnxnanbsnfns00000000101" colorscheme="npnxnanbnsnfns00010000101" string_table="npnxnanbnsnfns00010000101" />
-    <layout name="pxabnsnfns00000000101" font="Lato" controllayout="pxabnsnfns00000000101" colorscheme="npnxnanbnsnfns00010000101" string_table="npnxnanbnsnfns00010000101" />
-    <layout name="npxnabnsnfns00000000101" font="Lato" controllayout="npxnabnsnfns00000000101" colorscheme="npnxnanbnsnfns00010000101" string_table="npnxnanbnsnfns00010000101" />
-    <layout name="npnxnanbnsnfns00000000101" font="Lato" controllayout="npnxnanbnsnfns00000000101" colorscheme="npnxnanbnsnfns00010000101" string_table="npnxnanbnsnfns00010000101" />
-    <layout name="pxabnsnfns00000000100" font="Lato" controllayout="pxabnsnfns00000000100" colorscheme="npnxnanbnsnfns00010000101" string_table="npnxnanbnsnfns00010000101" />
-    <layout name="npnxnanbnsnfns00010000101" font="Lato" controllayout="npnxnanbnsnfns00010000101" colorscheme="npnxnanbnsnfns00010000101" string_table="npnxnanbnsnfns00010000101" />
+    <layout name="npnxnanbsnfns00000000101" font="Lato" controllayout="npnxnanbsnfns00000000101" colorscheme="pxabnsnfns00000000101" string_table="pxabnsnfns00000000101" />
+    <layout name="pxabnsnfns00000000101" font="Lato" controllayout="pxabnsnfns00000000101" colorscheme="pxabnsnfns00000000101" string_table="pxabnsnfns00000000101" />
+    <layout name="npxnabnsnfns00000000101" font="Lato" controllayout="npxnabnsnfns00000000101" colorscheme="pxabnsnfns00000000101" string_table="pxabnsnfns00000000101" />
+    <layout name="npnxnanbnsnfns00000000101" font="Lato" controllayout="npnxnanbnsnfns00000000101" colorscheme="pxabnsnfns00000000101" string_table="pxabnsnfns00000000101" />
+    <layout name="pxabnsnfns00000000100" font="Lato" controllayout="pxabnsnfns00000000100" colorscheme="pxabnsnfns00000000101" string_table="pxabnsnfns00000000101" />
+    <layout name="npnxnanbnsnfns00010000101" font="Lato" controllayout="npnxnanbnsnfns00010000101" colorscheme="pxabnsnfns00000000101" string_table="pxabnsnfns00000000101" />
   </layouts>
   <control_options>
     <optiongroups>
@@ -253,7 +253,7 @@
     </control_layout>
   </control_layouts>
   <colorschemes>
-    <colorscheme name="npnxnanbnsnfns00010000101">
+    <colorscheme name="pxabnsnfns00000000101">
       <color_group name="accessibility">
         <group_colors>
           <color name="focus_rect">
@@ -1430,7 +1430,7 @@
     </colorscheme>
   </colorschemes>
   <string_tables>
-    <string_table name="npnxnanbnsnfns00010000101">
+    <string_table name="pxabnsnfns00000000101">
       <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
       <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
       <string id="acc_correct_choice">%answer% (correct choice)</string>
@@ -1615,6 +1615,7 @@
         <slidelink slideid="_player.6MnzKuN3jdp" displaytext="Module 3" expand="true" type="slide" translationId="6phAi9Omy2n">
           <links>
             <slidelink slideid="_player.6MnzKuN3jdp.5X6jp4Rtxcz" displaytext="Module 3" expand="false" type="slide" translationId="5bmWpdagKRG" />
+            <slidelink slideid="_player.6MnzKuN3jdp.6qtnwugFJjT" displaytext="start screen m3" expand="false" type="slide" translationId="5pwPWqzU30O" />
             <slidelink slideid="_player.6MnzKuN3jdp.5qCYeD5VQpv" displaytext="DRAG-AND-DROP INTERACTION" expand="false" type="slide" translationId="5jBW6R4MoHB" />
             <slidelink slideid="_player.6MnzKuN3jdp.6YYuLWbt69f" displaytext="Mod2 badges" expand="false" type="slide" translationId="5dPGqHz5Zn1" />
           </links>

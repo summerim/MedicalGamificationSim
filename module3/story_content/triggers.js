@@ -2,19 +2,19 @@ function ExecuteScript(strId)
 {
   switch (strId)
   {
-      case "5y5ho4r5tIh":
+      case "6UYtK4xGhpW":
         Script1();
         break;
-      case "5vwBgiSxvpJ":
+      case "6i7vklYqxE0":
         Script2();
         break;
-      case "6OQnm9z6X4i":
+      case "62zoI9fHqVn":
         Script3();
         break;
-      case "5xHUYoMYz9u":
+      case "6nBnHvH8lyF":
         Script4();
         break;
-      case "61j2sDrBXdS":
+      case "5zfTzt9GwIj":
         Script5();
         break;
   }
